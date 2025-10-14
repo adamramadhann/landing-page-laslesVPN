@@ -19,7 +19,10 @@ body {
 }
 
  main {
+    max-width: 1440px;
     width: 100%;
+    margin: 0 auto; 
+    overflow: hidden;
  }
 
 header {
@@ -335,3 +338,82 @@ header {
 }
 
 /* pr atur image  sesuai di design dengan memberkaan clss di setiap image */
+
+/* testimonials section */
+
+.testimonials-section {
+    width: 100%;
+    display: grid;
+    /* flex-direction: column;
+    align-items: center; */
+    gap: 20px;
+    text-align: center;
+    padding-top: 80px;
+}
+
+.perent-card-testimonials {
+    width: 1300px;
+    display: flex;
+    align-items: center;
+    gap: 50px;
+    padding: 40px 0px;
+}
+
+.wrapper-card-testimonials {
+    width: 400px;
+    height: 230px;
+    border: 2px solid #DDDDDD;
+    border-radius: 10px;
+    padding: 30px;
+    display: grid;
+    gap: 20px;
+}
+
+.wrapper-header-user {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+}
+
+.wrapper-user-biodata {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.wrapper-user-biodata img {
+    width: 50px;
+    height: 50px;
+    border-radius: 100%;
+    object-fit: cover;
+}
+
+.wrapper-info-user {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.wrapper-info-user .user-name {
+   font-size: 18px;
+   font-weight: 600;
+   color: #0B132A; 
+}
+
+.wrapper-info-user .user-address {
+    font-size: 14px;
+    color: #4F5665; 
+ }
+
+ .wrapper-header-user span {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+ }
+
+ .wrapper-header-user span img {
+    width: 16px;
+    height: 16px;
+    object-fit: cover;
+ }
